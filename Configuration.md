@@ -34,7 +34,7 @@ The [On|Off] parameters are optional. Without them, if the blacklist is enabled,
 ## Version
 Easiest thing to configure: don't change it. If you do change it, it will break the plugin and prevent you from knowing about config updates.
 
-# N Value
+## N Value
 The "N" value is not like the nth term at all, it stands for "Name". So when changing this value, it will change the head dropped when spawned in, e.g: Here's the default value for dropped zombie heads:
 
     zombieHeadN: MHF_Zombie
