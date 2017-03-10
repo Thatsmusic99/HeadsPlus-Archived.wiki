@@ -49,5 +49,3 @@ Now let's tweak the plugin and mess around a bit. Let's say we want the option t
     zombieHeadN: MHF_Chicken
 
 After that, reload the config (or start the server), and before you know it zombies will be dropping chicken heads. I mean, who wouldn't want that?
-
-- More coming soon.
