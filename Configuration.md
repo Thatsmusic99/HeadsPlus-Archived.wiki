@@ -34,6 +34,9 @@ The [On|Off] parameters are optional. Without them, if the blacklist is enabled,
 ## Version
 Easiest thing to configure: don't change it. If you do change it, it will break the plugin and prevent you from knowing about config updates.
 
+# Configuring heads.yml
+The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
+
 ## N Value
 The "N" value is not like the nth term at all, it stands for "Name". So when changing this value, it will change the head dropped when spawned in, e.g: Here's the default value for dropped zombie heads:
 
