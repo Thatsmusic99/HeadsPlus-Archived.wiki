@@ -31,6 +31,18 @@ to disable, and the IG command:
 
 The [On|Off] parameters are optional. Without them, if the blacklist is enabled, it is disabled, if disabled, it is re-enabled.
 
+## SellHeads
+The sellHeads option requires Vault and SimpleAPI in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
+
+But if you don't want players making easy cash from heads, you can easily disable it:
+
+    sellHeads: false
+
+## CraftHeads
+Unlike other plugins, HeadsPlus offers custom recipes. But if you want to disable these recipes, you can disable them here:
+
+    craftHeads: false
+
 ## Version
 Easiest thing to configure: don't change it. If you do change it, it will break the plugin and prevent you from knowing about config updates.
 
