@@ -32,7 +32,7 @@ to disable, and the IG command:
 The [On|Off] parameters are optional. Without them, if the blacklist is enabled, it is disabled, if disabled, it is re-enabled.
 
 ## SellHeads
-The sellHeads option requires Vault and SimpleAPI in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
+The sellHeads option requires only Vault in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
 
 But if you don't want players making easy cash from heads, you can easily disable it:
 
