@@ -1,4 +1,4 @@
-#Welcome to the HeadsPlus wiki!
+# Welcome to the HeadsPlus wiki!
 HeadsPlus is currently a plugin under construction, also inspired by many different resources. The following features include:
 * The /head command (of course ;) )
 * Certain entities dropping their heads on death events
