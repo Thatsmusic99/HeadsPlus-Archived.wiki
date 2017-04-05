@@ -26,3 +26,6 @@
 
     /headsplus purgedata - Purges data.yml.
     Permission: headsplus.maincommand.purgedata
+
+    /sellhead - Sells a head in your hand.
+    Permission: headsplus.sellhead
