@@ -27,9 +27,22 @@ Time to take some pressure off everyone. The config and IG command for enabling/
 
 to disable, and the IG command:
 
-    /headsplus blacklist [On|Off]
+    /hp blacklist [On|Off]
 
 The [On|Off] parameters are optional. Without them, if the blacklist is enabled, it is disabled, if disabled, it is re-enabled.
+
+## The World blacklist
+Are there worlds where you don't want mobs and the such to drop heads? Where you don't want players to craft heads and make easy money? Easy fix. In the config, you'll find blacklistw (blacklist world):
+
+    blacklistw: []
+
+To add onto it in game, you can use the command:
+ 
+    /hp blacklistwadd <World>
+
+And to just remove, do:
+
+    /hp blacklistwdel <World>
 
 ## SellHeads
 The sellHeads option requires only Vault in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
