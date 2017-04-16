@@ -56,11 +56,40 @@ Unlike other plugins, HeadsPlus offers custom recipes. But if you want to disabl
 
     craftHeads: false
 
-## Version
-Easiest thing to configure: don't change it. If you do change it, it will break the plugin and prevent you from knowing about config updates.
+## Auto reload on first join
+What the config's talking about here is that after the server starts up, the first player that joins will trigger the reload command. This is an option because some servers may have issues with head textures and sometimes lore not showing up when someone tries to craft a skull. If you don't have craftHeads on or your server loads head textures just fine, you can disable it, however I would recommend keeping it on for best experience:
+    
+    autoReloadOnFirstJoin: true
+
+## World blacklist
+Unlike the blacklist of heads, this blacklists worlds where you don't want mobs to drop their heads and players to craft heads. Take for example creative worlds - you don't want everyone crafting heads and making easy money from Creative, which is why craftHeads is disabled by default. To add a world, you just have to add the world name to the blacklistw option:
+
+    blacklistw:
+    - creative
+
+Or use the command to add a world:
+
+    /hp blacklistwadd <World>
+
+Or to remove:
+
+    /hp blacklistwdel <World>
+
+## Toggling the world blacklist
+Sometimes we just need a change, don't we? To disable the world blacklist, tweak the option:
+
+    blacklistwOn: true
+
+to false. Or you can use the command:
+
+    /hp blacklistw [On|Off]
+
+There! config.yml has been mastered!
 
 # Configuring heads.yml
 The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
+
+Remember if you don't want to edit heads.yml yourself, I have made a public pre-made "pro" version: https://github.com/Thatsmusic99/HeadsPlus/blob/master/heads.yml
 
 ## N Value
 The "N" value is not like the nth term at all, it stands for "Name". So when changing this value, it will change the head dropped when spawned in, e.g: Here's the default value for dropped zombie heads:
@@ -74,3 +103,41 @@ Now let's tweak the plugin and mess around a bit. Let's say we want the option t
     zombieHeadN: MHF_Chicken
 
 After that, reload the config (or start the server), and before you know it zombies will be dropping chicken heads. I mean, who wouldn't want that?
+
+## C Value
+The "C" value stands for chance, which means the chances of a head being dropped. 100 means every time, 0 means not at all. Here's an example:
+
+    zombieHeadC: 25
+
+So what if we want zombie heads to have a 1 in 2 chance of dropping? 1 in 2 also means 50 in 100, so we change zombieHeadC to 50:
+
+    zombieHeadC: 50
+
+So now zombie heads are now fairly common.
+
+## DN Value
+The "DN" stands for display name, which is simply the displayed name of a head when you hover over the head or hold it. The DN value is the only value that can accept colour and format codes. 
+
+Seeing that DN is pretty self-explanatory, there's a small twist when it comes to playerHeadDN: it uses a placeholder, %d. But what does %d do?
+
+%d means the player head's name, so for example, say I killed Basher372 (just FYI, I know him, he's just not a Minecraft player anymore) and this was playerHeadDN's value:
+
+    playerHeadDN: '%d''s head'
+
+Remember when including apostrophes, you have to use two of them - one would simply mess up the config and throw errors, which you don't want. Not to mention the config likes to have apostrophes at the beginning and end of the HeadDN value, so if you forget those, the config one again won't be happy.
+
+The display name of the skull will end up being Basher372's head - %d is replaced with Basher372.
+
+# P value
+If you're selling heads and want to give them a specific price, you can easily toggle this. Say for example I wanted to sell a sellable llama head for $50.00, but then again, the config is scary and all I see is this:
+
+    llamaHeadP: 0.0
+
+The reason the 0.0 is there is because the value is a double, not an int, so in other words you have to put a decimal place unless you want the plugin to start yelling at you.
+
+However, we can easily set it to:
+
+    llamaHeadP: 50.0
+
+So now you earn $50 from selling a llama head. Woohoo!
+
