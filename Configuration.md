@@ -141,3 +141,36 @@ However, we can easily set it to:
 
 So now you earn $50 from selling a llama head. Woohoo!
 
+# Editing messages.yml 
+Simply, all messages support color and format codes. However, there are two placeholders you must know of:
+
+## The %w placeholder
+The %w placeholder stands for "world", which will return the name of a world. However, this is only available in the following message options:
+
+    world-added
+    world-removed
+
+## The %p placeholder
+The %p placeholder stands for "player", which returns the name of a player. Once again, it can only be used in the following options:
+
+    head-added
+    head-removed
+
+# Editing crafting.yml
+Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
+
+Here's how to edit crafting.yml: You can only add a maximum of 8 items to the list, or the plugin will either: 1. Reset the config, 2. Throw angry errors at you.
+You can only add item IDs, which can be found here: http://minecraft-ids.grahamedgecombe.com/ (without the minecraft: part).
+
+Here's an example - say I wanted to add a blaze rod to the blaze recipe. The current config looks like this:
+
+    blazeI:
+    BLAZE_POWDER
+
+I would go to the link above and find the blaze rod ID, I'd find it's minecraft:blaze_rod. We'd take out the minecraft: to be left with blaze_rod. We simply then add this to the config:
+
+    blazeI:
+    BLAZE_POWDER
+    BLAZE_ROD
+
+Now when we restart or reload the server (remember - NOT /hp reload), we can now craft a blaze head using a skull, blaze powder and a blaze rod! However please remember that the skull cannot be removed, this is not a custom recipe plugin (just for skulls).
