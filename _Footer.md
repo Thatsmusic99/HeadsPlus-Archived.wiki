@@ -1,0 +1,1 @@
+The HeadsPlus plugin built by Thatsmusic99 is open-source for learning purposes only, not for copying or collaborating. If you think about using any code directly from HeadsPlus, talk to TM first. Thank you.
