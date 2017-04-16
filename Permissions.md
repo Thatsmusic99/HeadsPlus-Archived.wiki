@@ -1,0 +1,25 @@
+    headsplus.* - Wildcard permission for all HeadsPlus permissions.
+    Children:
+        headsplus.craft - Allows players to craft heads.
+        headsplus.sellhead - Allows players to use /sellhead.
+        headsplus.head - Allows players to use /head.
+        headsplus.maincommand - Allows players to use the main /hp command and review the help menu, which will display 
+    commands based on their permissions.
+        headsplus.maincommand.* - Wildcard permission for HeadsPlus subcommands.
+        Children:
+            headsplus.maincommand.blacklist.add - Allows a player to add a head to the blacklist.
+            headsplus.maincommand.blacklist.delete - Allows a player to remove a head from the blacklist.
+            headsplus.maincommand.blacklist.list - Lists blacklisted heads.
+            headsplus.maincommand.blacklist.toggle - Allows a player to toggle the blacklist on and off.
+            headsplus.maincommand.blacklistw.add - Allows a player to add a world to the world blacklist.
+            headsplus.maincommand.blacklistw.delete - Allows a player to remove a world from the world blacklist.
+            headsplus.maincommand.blacklistw.list - Lists blacklisted worlds.
+            headsplus.maincommand.blacklistw.toggle - Allows a player to toggle the world blacklist on and off.
+            headsplus.maincommand.info - Displays plugin info.
+            headsplus.maincommand.reload - Allows a player to reload the plugin.
+            headsplus.maincommand.purgedata - Allows a player to purge data.yml.
+        headsplus.bypass.* - Wildcard permission for bypassing blacklists.
+        Children: 
+           headsplus.bypass.blacklist - Bypasses the blacklist.
+           headsplus.bypass.blacklistw - Bypasses the world blacklist
+       NOTE: Remember you can negate some of these permissions for OPed users.
