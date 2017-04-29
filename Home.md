@@ -14,7 +14,9 @@ When you first use the plugin, HeadsPlus has a few things it needs you to set up
 1. Start up the server with the plugin, same as you usually would do with the plugin.
 2. For worlds like minigame worlds or creative worlds, add them to the world blacklist in config.yml. This will prevent the players from making easy money out of crafting heads.
 3. Change "craftHeads" to true.
-4. Restart or reload the server, not the config - this will not change a thing.
+4. Run the command /hp reload.
 5. Happy crafting!
+
+But if you want it to be shut down entirely, set "disableCrafting" to true and restart/reload the server, /hp reload has no effect.
 
 Any issues, contact me on Spigot ( https://www.spigotmc.org/members/thatsmusic99.318719/ ) or on the issue tracker.
