@@ -3,6 +3,9 @@
     /head <IGN> - Gives you a head based on a player name.
     Permission: headsplus.head
 
+    /sellhead - Sells a head in your hand.
+    Permission: headsplus.sellhead
+
     /headsplus - Main command with some sub-commands.
     Permission: headsplus.maincommand
 
@@ -27,5 +30,14 @@
     /headsplus purgedata - Purges data.yml.
     Permission: headsplus.maincommand.purgedata
 
-    /sellhead - Sells a head in your hand.
-    Permission: headsplus.sellhead
+    /headsplus blacklistwadd <World> - Adds a world to the world blacklist.
+    Permission: headsplus.maincommand.blacklistw.add
+
+    /headsplus blacklistwdel <World> - Removes a world from the world blacklist.
+    Permission: headsplus.maincommand.blacklistw.delete
+
+    /headsplus blacklistw [On|Off] - Toggles the world blacklist.
+    Permission: headsplus.maincommand.blacklistw.toggle
+
+    /headsplus blacklistwl [Page no.] - Lists blacklisted worlds.
+    Permission: headsplus.maincommand.blacklistw.list
