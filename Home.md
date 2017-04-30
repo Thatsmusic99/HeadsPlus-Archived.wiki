@@ -1,5 +1,5 @@
 # Welcome to the HeadsPlus wiki!
-HeadsPlus is currently a plugin under construction, also inspired by many different resources. The following features include:
+HeadsPlus is a plugin inspired by many different resources. The following features include:
 * The /head command (of course ;) ).
 * Specific entities dropping their heads on death events (common mobs and animals - not arrows, exp orbs, etc.).
 * Shapeless recipes that can make heads (disabled on default).
