@@ -17,7 +17,6 @@
             headsplus.maincommand.blacklistw.toggle - Allows a player to toggle the world blacklist on and off.
             headsplus.maincommand.info - Displays plugin info.
             headsplus.maincommand.reload - Allows a player to reload the plugin.
-            headsplus.maincommand.purgedata - Allows a player to purge data.yml.
         headsplus.bypass.* - Wildcard permission for bypassing blacklists.
         Children: 
            headsplus.bypass.blacklist - Bypasses the blacklist.
