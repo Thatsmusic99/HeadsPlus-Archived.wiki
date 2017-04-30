@@ -27,9 +27,6 @@
     /headsplus blacklistl [Page no.] - Lists all the blacklisted heads from the config.
     Permission: headsplus.maincommand.blacklist.list
 
-    /headsplus purgedata - Purges data.yml.
-    Permission: headsplus.maincommand.purgedata
-
     /headsplus blacklistwadd <World> - Adds a world to the world blacklist.
     Permission: headsplus.maincommand.blacklistw.add
 
