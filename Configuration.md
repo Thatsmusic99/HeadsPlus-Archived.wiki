@@ -128,7 +128,7 @@ Remember when including apostrophes, you have to use two of them - one would sim
 
 The display name of the skull will end up being Basher372's head - %d is replaced with Basher372.
 
-# P value
+## P value
 If you're selling heads and want to give them a specific price, you can easily toggle this. Say for example I wanted to sell a sellable llama head for $50.00, but then again, the config is scary and all I see is this:
 
     llamaHeadP: 0.0
@@ -140,6 +140,17 @@ However, we can easily set it to:
     llamaHeadP: 50.0
 
 So now you earn $50 from selling a llama head. Woohoo!
+
+## EN Value
+The EN value is an odd one, and usually, it's left untouched. But here's how to edit it anyway: When you click on a head, you usually get a message saying "That is [Someone]'s head!" or in this case, "That is a [Whatever]'s head!". With the EN value, you get to change whatever's being clicked. Say for example we want to change "That is a Blaze's head!" to "That is a heavenly human on fire's head!" - first, we need to find the EN value for the blaze:
+
+    blazeHeadEN: Blaze
+
+Then simply change it to:
+
+    blazeHeadEN: heavenly human on fire
+
+And et voila, you've got a heavenly human on fire!
 
 # Editing messages.yml 
 Simply, all messages support color and format codes. However, there are two placeholders you must know of:
@@ -155,6 +166,23 @@ The %p placeholder stands for "player", which returns the name of a player. Once
 
     head-added
     head-removed
+
+Or otherwise, it means the owner's head in:
+
+    head-interact-message
+    head-mhf-interact-message
+    head-mhf-interact-message-2
+    
+## The %m placeholder
+This is a weird placeholder, because it doesn't even show up in the config. But when you interact with a head, you can actually get the name of the player interacting with the head - for example, if I (Thatsmusic99) interacted with a head and the config option was set to this:
+
+    head-interact-message: %m, that is %p''s head!
+
+I would get the message "Thatsmusic99, that is someone's head!" - it can be used in the following options:
+
+    head-interact-message
+    head-mhf-interact-message
+    head-mhf-interact-message2
 
 # Editing crafting.yml
 Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
