@@ -84,6 +84,9 @@ to false. Or you can use the command:
 
     /hp blacklistw [On|Off]
 
+## Theme colors
+A recent new feature came out, introducing the theme colors. This can be modified in the config - but what does it do? It allows you to change the colors on the help menu. It's pretty self-explanatory - all Minecraft colors are accepted, however you can't used the color codes, e.g &5, &7 etc. You'll have to use the official names.
+
 There! config.yml has been mastered!
 
 # Configuring heads.yml
