@@ -6,6 +6,8 @@ HeadsPlus is a plugin inspired by many different resources. The following featur
 * Blacklisting - any heads you don't want that are commonly used can easily be blocked.
 * So much more!
 
+This was not mentioned in the resource, but this plugin requires Vault in order to sell heads.
+
 Further pages will be made to give instructions on the config, the commands, etc.
 
 ## What HeadsPlus needs you to do when installing to a server
