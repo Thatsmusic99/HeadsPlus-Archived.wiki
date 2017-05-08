@@ -85,6 +85,7 @@ to false. Or you can use the command:
     /hp blacklistw [On|Off]
 
 ## Theme colors
+### Added in 1.1.0
 A recent new feature came out, introducing the theme colors. This can be modified in the config - but what does it do? It allows you to change the colors on the help menu. It's pretty self-explanatory - all Minecraft colors are accepted, however you can't used the color codes, e.g &5, &7 etc. You'll have to use the official names.
 
 There! config.yml has been mastered!
@@ -186,6 +187,10 @@ I would get the message "Thatsmusic99, that is someone's head!" - it can be used
     head-interact-message
     head-mhf-interact-message
     head-mhf-interact-message2
+
+## %h placeholder
+### Added in 1.1.1
+This placeholder is for the plugin prefix, which is at the top of messages.yml and commonly seen at the beginning of some options. Simply adding this placeholder will plop the prefix wherever you like - the %h placeholder supports all options.
 
 # Editing crafting.yml
 Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
