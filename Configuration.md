@@ -192,6 +192,13 @@ I would get the message "Thatsmusic99, that is someone's head!" - it can be used
 ### Added in 1.1.1
 This placeholder is for the plugin prefix, which is at the top of messages.yml and commonly seen at the beginning of some options. Simply adding this placeholder will plop the prefix wherever you like - the %h placeholder supports all options.
 
+## The %l and %b placeholders
+I've put these two placeholders under the same title because they can be used in one option only, and the same option:
+
+    sell-success
+
+The %l placeholder is used to show the amount given to a player when they sell their head, and %b is the total balance afterwards.
+
 # Editing crafting.yml
 Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
 
