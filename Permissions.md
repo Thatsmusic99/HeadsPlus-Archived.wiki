@@ -15,10 +15,15 @@
             headsplus.maincommand.blacklistw.delete - Allows a player to remove a world from the world blacklist.
             headsplus.maincommand.blacklistw.list - Lists blacklisted worlds.
             headsplus.maincommand.blacklistw.toggle - Allows a player to toggle the world blacklist on and off.
+            headsplus.maincommand.whitelist.add - Allows a player to add a head to the whitelist.
+            headsplus.maincommand.whitelist.delete - Allows a player to remove a head from the whitelist.
+            headsplus.maincommand.whitelist.list - Lists whitelisted heads.
+            headsplus.maincommand.whitelist.toggle - Allows a player to toggle the whitelist on and off.
             headsplus.maincommand.info - Displays plugin info.
             headsplus.maincommand.reload - Allows a player to reload the plugin.
         headsplus.bypass.* - Wildcard permission for bypassing blacklists.
         Children: 
            headsplus.bypass.blacklist - Bypasses the blacklist.
-           headsplus.bypass.blacklistw - Bypasses the world blacklist
+           headsplus.bypass.blacklistw - Bypasses the world blacklist.
+           headsplus.bypass.whitelist - Bypasses the whitelist.
        NOTE: Remember you can negate some of these permissions for OPed users.
