@@ -44,6 +44,11 @@ And to just remove, do:
 
     /hp blacklistwdel <World>
 
+## The whitelist
+Why blacklist every single head in the world when you can just use this simplistic tool? That's right. We have whitelists now!
+
+This works in the same manner as blacklists, but will override them. So if you have a blacklisted head that isn't whitelisted, then you'll get told that the head isn't whitelisted. But if that head was whitelisted, it would still be blacklisted.
+
 ## SellHeads
 The sellHeads option requires only Vault in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
 
