@@ -38,3 +38,15 @@
 
     /headsplus blacklistwl [Page no.] - Lists blacklisted worlds.
     Permission: headsplus.maincommand.blacklistw.list
+
+    /headsplus whitelistadd <IGN> - Adds a player name to the /head whitelist.
+    Permission: headsplus.maincommand.whitelist.add
+
+    /headsplus whitelistdel <IGN> - Removes a player name from the /head whitelist.
+    Permission: headsplus.maincommand.whitelist.delete
+
+    /headsplus whitelist [On|Off] - Toggles the whitelist on and off.
+    Permission: headsplus.maincommand.whitelist.toggle
+
+    /headsplus whitelistl [Page no.] - Lists all the whitelisted heads from the config.
+    Permission: headsplus.maincommand.whitelist.list
