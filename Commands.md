@@ -50,3 +50,15 @@
 
     /headsplus whitelistl [Page no.] - Lists all the whitelisted heads from the config.
     Permission: headsplus.maincommand.whitelist.list
+
+    /headsplus whitelistwadd <World> - Adds a world to the world whitelist.
+    Permission: headsplus.maincommand.whitelistw.add
+
+    /headsplus whitelistwdel <World> - Removes a world from the world whitelist.
+    Permission: headsplus.maincommand.whitelistw.delete
+
+    /headsplus whitelistw [On|Off] - Toggles the world whitelist.
+    Permission: headsplus.maincommand.whitelistw.toggle
+
+    /headsplus whitelistwl [Page no.] - Lists whitelisted worlds.
+    Permission: headsplus.maincommand.whitelistw.list
