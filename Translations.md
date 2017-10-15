@@ -1,11 +1,11 @@
-As of 3.1.2, HeadsPlus is now able to be translated into multiple languages. This includes Spanish, German, French, etc.
+As of 3.1.2, HeadsPlus is now able to be translated into multiple languages. This includes Spanish, German, French, etc.  
 
-If you're interested in helping translate HeadsPlus, let TM know in a private message on Spigot: [Spigot page](https://www.spigotmc.org/members/thatsmusic99.318719/)
-
-**English:** - 100% complete by Thatsmusic99 (UK)
-**French:** - _Open_
-**German:** - _Open_
-**Spanish:** - _Open_
-**Italian:** - _Open_
-
+If you're interested in helping translate HeadsPlus, let TM know in a private message on Spigot: [Spigot page](https://www.spigotmc.org/members/thatsmusic99.318719/)  
+  
+**English:** - 100% complete by Thatsmusic99 (UK)  
+**French:** - _Open_  
+**German:** - _Open_  
+**Spanish:** - _Open_  
+**Italian:** - _Open_  
+  
 Feel free to suggest any new languages to be added here!
