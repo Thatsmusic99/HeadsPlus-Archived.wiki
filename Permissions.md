@@ -5,6 +5,8 @@
         headsplus.head - Allows players to use /head.
         headsplus.maincommand - Allows players to use the main /hp command and review the help menu, which will display 
     commands based on their permissions.
+        headsplus.notify - Notifies players if a new update is available.
+        headsplus.heads - Allows players to use /heads.
         headsplus.maincommand.* - Wildcard permission for HeadsPlus subcommands.
         Children:
             headsplus.maincommand.blacklist.add - Allows a player to add a head to the blacklist.
