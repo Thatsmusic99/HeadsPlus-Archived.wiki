@@ -3,7 +3,10 @@
     /head <IGN> - Gives you a head based on a player name.
     Permission: headsplus.head
 
-    /sellhead [One] - Sells the head(s) in your hand, use the "One" parameter to just sell one.
+    /heads - Displays a selection of heads.
+    Permission: headsplus.heads
+
+    /sellhead [#|All|Entity name] - Sells the head(s) in your hand.
     Permission: headsplus.sellhead
 
     /headsplus - Main command with some sub-commands.
