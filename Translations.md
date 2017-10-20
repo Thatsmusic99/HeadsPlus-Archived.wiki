@@ -7,5 +7,6 @@ If you're interested in helping translate HeadsPlus, let TM know in a private me
 **German:** - _Open_  
 **Spanish:** - _Open_  
 **Italian:** - _Open_  
+**Romanian:** - Started by DariusTK
   
 Feel free to suggest any new languages to be added here!
