@@ -9,6 +9,12 @@
     /sellhead [#|All|Entity name] - Sells the head(s) in your hand.
     Permission: headsplus.sellhead
 
+    /myhead - Retrieves your own head 
+    Permission: headsplus.myhead
+
+    /hplb [Total|Entity|Page #] [Page #] - Displays the leaderboards.
+    Permission: headsplus.display.leaderboards
+
     /headsplus - Main command with some sub-commands.
     Permission: headsplus.maincommand
 
