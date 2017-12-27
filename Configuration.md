@@ -93,7 +93,17 @@ to false. Or you can use the command:
 ### Added in 1.1.0
 A recent new feature came out, introducing the theme colors. This can be modified in the config - but what does it do? It allows you to change the colors on the help menu. It's pretty self-explanatory - all Minecraft colors are accepted, however you can't used the color codes, e.g &5, &7 etc. You'll have to use the official names.
 
-There! config.yml has been mastered!
+## Update checker and notifier
+This is pretty self-explanatory. The update checker checks for plugin updates, so if you turn it off, it won't check for updates. If it is turned on, it will search for a new update and post a response in console.
+
+The notifier meanwhile is used to notify admins in game of the update (the permission node is headsplus.notify). This won't change anything in the console.
+
+## Stopping the placement of sellable heads.
+If you place a sellable head and break it again, you'll notice it loses the ability to be sold. Why is this? I don't know either - it's something to do with Spigot or similar. Anyways, let's get to the point.
+
+This option makes it so that sellable heads can't be placed for them to lose their sellable ability. This can always be bypassed:
+
+    stop-placement-of-sellable-heads: false
 
 # Configuring heads.yml
 The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
