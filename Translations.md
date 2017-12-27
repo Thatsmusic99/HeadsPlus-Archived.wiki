@@ -8,6 +8,6 @@ If you're interested in helping translate HeadsPlus, let TM know in a private me
 **Spanish:** - _Open_  
 **Italian:** - _Open_  
 **Romanian:** - 100% complete by DariusTK  
-**Hungarian:** - Offered by Toldi
+**Hungarian:** - 100& complete by Toldi
   
 Feel free to suggest any new languages to be added here!
