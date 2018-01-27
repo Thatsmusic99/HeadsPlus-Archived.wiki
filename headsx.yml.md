@@ -135,3 +135,19 @@ Now there's quite a lot of rubbish we don't want there. What we want is the gibb
             texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGU3NTc1YmQyOTJlZTk4MDE4YzUyNjg0ZmJkMmYzMTg5YjI0ZTUyNDE2YjIwZTM4MDI1NGNhZmEzZDM5MCJ9fX0
 
 And that should do it! You have your own custom head! If your server's already running, use /hp reload to see if it comes up.
+
+## Using heads.yml
+
+If you want to use custom heads in heads.yml, then it's never been easier. Take for example you want parrots to drop parrot heads, take the head in question from headsx.yml:
+
+    heads:
+        parrot:
+            price: default
+            ...
+
+Take the "parrot" value under the "heads" section. Then, go to heads.yml and add this to the parrotHeadN list:
+
+     parrotHeadN:
+     - HP#parrot
+
+The HP# prefix says it comes from headsx.yml. Now just reload the config and watch the magic happen!
