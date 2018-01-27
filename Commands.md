@@ -1,7 +1,8 @@
 # List of commands with their permissions
 
-    /head <IGN> - Gives you a head based on a player name.
+    /head <IGN|Player to give head to> [IGN] - Gives you a head based on a player name.
     Permission: headsplus.head
+    Permission to give heads to others: headsplus.head.others
 
     /heads - Displays a selection of heads.
     Permission: headsplus.heads
