@@ -95,6 +95,20 @@ to false. Or you can use the command:
 ### Added in 1.1.0
 A recent new feature came out, introducing the theme colors. This can be modified in the config - but what does it do? It allows you to change the colors on the help menu. It's pretty self-explanatory - all Minecraft colors are accepted, however you can't used the color codes, e.g &5, &7 etc. You'll have to use the official names.
 
+### Other themes
+Or alternatively, there's the custom themes. How to get those themes though? It's easier said than done; find the value theme (DON'T CHANGE pTheme!!), and include one of the following values:
+
+- Classic
+- Coal
+- Iron
+- Ruby
+- Diamond
+- Emerald
+- Amethyst
+- Ocean
+- Beehive
+- Sapphire
+
 ## Update checker and notifier
 This is pretty self-explanatory. The update checker checks for plugin updates, so if you turn it off, it won't check for updates. If it is turned on, it will search for a new update and post a response in console.
 
