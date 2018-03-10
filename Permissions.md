@@ -1,8 +1,11 @@
     headsplus.* - Wildcard permission for all HeadsPlus permissions.
+
     Children:
         headsplus.craft - Allows players to craft heads.
         headsplus.sellhead - Allows players to use /sellhead.
         headsplus.head - Allows players to use /head.
+        headsplus.challenges - Allows players to use /hpc.
+        headsplus.leaderboards - Allows players to use /hplb.
         headsplus.maincommand - Allows players to use the main /hp command and review the help menu, which will display 
     commands based on their permissions.
         headsplus.notify - Notifies players if a new update is available.
@@ -27,6 +30,8 @@
             headsplus.maincommand.whitelistw.toggle - Allows a player to toggle the whitelist on and off.
             headsplus.maincommand.info - Displays plugin info.
             headsplus.maincommand.reload - Allows a player to reload the plugin.
+            headsplus.maincommand.profile - Allows a player to view their HeadsPlus profile.
+            headsplus.maincommand.profile.others - Allows a player to view other players' profiles.
         headsplus.bypass.* - Wildcard permission for bypassing blacklists.
         Children: 
            headsplus.bypass.blacklist - Bypasses the blacklist.
