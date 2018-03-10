@@ -14,7 +14,10 @@
     Permission: headsplus.myhead
 
     /hplb [Total|Entity|Page #] [Page #] - Displays the leaderboards.
-    Permission: headsplus.display.leaderboards
+    Permission: headsplus.leaderboards
+
+    /hpc - Displays your challenges.
+    Permission: headsplus.challenges
 
     /headsplus - Main command with some sub-commands.
     Permission: headsplus.maincommand
@@ -72,3 +75,7 @@
 
     /headsplus whitelistwl [Page no.] - Lists whitelisted worlds.
     Permission: headsplus.maincommand.whitelistw.list
+
+    /headsplus profile [Player] - Displays your own or another player's profile.
+    Permission: headsplus.maincommand.profile
+    Permission to view other profiles: headsplus.maincommand.profile.others
