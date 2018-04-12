@@ -79,3 +79,6 @@
     /headsplus profile [Player] - Displays your own or another player's profile.
     Permission: headsplus.maincommand.profile
     Permission to view other profiles: headsplus.maincommand.profile.others
+
+    /headsplus debug dump - Dumps a debut file (Still testing)
+    Permission: headsplus.maincommand.debug
