@@ -80,5 +80,8 @@
     Permission: headsplus.maincommand.profile
     Permission to view other profiles: headsplus.maincommand.profile.others
 
-    /headsplus debug dump - Dumps a debut file (Still testing)
+    /headsplus debug dump - Dumps a debug file
     Permission: headsplus.maincommand.debug
+
+   /headsplus head <view> <Entity Type> [Name|Lore|Mask] [Page] - Displays information about a specific head.
+   Permission: headsplus.maincommand.head
