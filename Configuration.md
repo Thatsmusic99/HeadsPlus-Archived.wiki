@@ -1,5 +1,3 @@
-# The section regarding heads.yml is outdated. Please wait until it is updated.
-
 # Editing config.yml
 
 Because the plugin has so many features that can be changed to your liking, the config can look scary and make absolutely no sense whatsoever. For example, what's the difference between N and DN? Here's a small guide to the config files:
