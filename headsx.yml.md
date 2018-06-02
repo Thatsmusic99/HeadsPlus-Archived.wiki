@@ -145,9 +145,10 @@ If you want to use custom heads in heads.yml, then it's never been easier. Take 
             price: default
             ...
 
-Take the "parrot" value under the "heads" section. Then, go to heads.yml and add this to the parrotHeadN list:
+Take the "parrot" value under the "heads" section. Then, go to heads.yml and add this to the parrot name list:
 
-     parrotHeadN:
-     - HP#parrot
+     parrot:
+         name:
+         - HP#parrot
 
 The HP# prefix says it comes from headsx.yml. Now just reload the config and watch the magic happen!
