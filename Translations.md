@@ -5,7 +5,7 @@ If you're interested in helping translate HeadsPlus, let TM know in a private me
 **English:** - 100% complete by Thatsmusic99 (UK)  
 **French:** - _Open_  
 **German:** - _Open_  
-**Spanish:** - _Open_  
+**Spanish:** - 100% complete by AlansS53 
 **Italian:** - _Open_  
 **Romanian:** - 100% complete by DariusTK  
 **Hungarian:** - 100% complete by Toldi
