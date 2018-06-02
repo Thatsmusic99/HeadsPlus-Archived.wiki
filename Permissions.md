@@ -68,6 +68,8 @@ headsplus.maincommand.profile.others - Allows a player to view other players' pr
 
 headsplus.maincommand.debug - Prints a debug report into plugins/HeadsPlus/debug.
 
+headsplus.maincommand.head - Displays information about a specific head.
+
 ### headsplus.bypass.*
 
 headsplus.bypass.blacklist - Bypasses the blacklist.
