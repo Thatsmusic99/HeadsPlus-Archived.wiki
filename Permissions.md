@@ -81,3 +81,7 @@ headsplus.bypass.whitelist - Bypasses the whitelist.
 headsplus.bypass.whitelistw - Bypasses the world whitelist.
 
 NOTE: Remember you can negate some of these permissions for OPed users.
+
+### Miscellaneous permissions
+
+headsplus.help.viewperms - Allows you to view permissions in /hp help <Command>
