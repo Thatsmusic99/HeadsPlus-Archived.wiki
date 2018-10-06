@@ -22,6 +22,10 @@ headsplus.notify - Notifies players if a new update is available.
 
 headsplus.heads - Allows players to use /heads.
 
+headsplus.sellhead - Allows players to use /sellhead.
+
+headsplus.myhead - Allows players to use /myhead.
+
 ## Child permissions
 
 ### headsplus.maincommand.*:
