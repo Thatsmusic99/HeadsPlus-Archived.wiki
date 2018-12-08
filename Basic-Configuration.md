@@ -162,6 +162,8 @@ I've put these two placeholders under the same title because they can be used in
 # Editing crafting.yml
 Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
 
+## Adding ingredients
+
 Here's how to edit crafting.yml: You can only add a maximum of 8 items to the list, or the plugin will either: 1. Reset the config, 2. Throw angry errors at you.
 You can only add item IDs, which can be found here: http://minecraft-ids.grahamedgecombe.com/ (without the minecraft: part).
 
@@ -179,3 +181,21 @@ I would go to the link above and find the blaze rod ID, I'd find it's minecraft:
         - BLAZE_ROD
 
 Now when we restart or reload the server (remember - NOT /hp reload), we can now craft a blaze head using a skull, blaze powder, and a blaze rod! However please remember that the skull cannot be removed, this is not a custom recipe plugin (just for skulls).
+
+## Changing the base item
+Recently, I added a new feature that lets you change the base ingredient for making skulls, which used to just be a skull.
+
+If you use 1.13 or newer versions, the material part is all you need to concentrate on.
+
+    base-item:
+        material: SKELETON_SKULL
+
+You can change "material" to whatever item you like.
+
+If you use 1.12.2 or older, you also have to look at the data value too. Say for example you want orange wool as a base item, you'll have to do it like this:
+
+    base-item:
+        material: WOOL
+        data: 1
+
+You can check items' data values by pressing F3+H in game.
