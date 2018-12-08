@@ -167,13 +167,15 @@ You can only add item IDs, which can be found here: http://minecraft-ids.grahame
 
 Here's an example - say I wanted to add a blaze rod to the blaze recipe. The current config looks like this:
 
-    blazeI:
-    BLAZE_POWDER
+    blaze:
+        ingredients:
+        - BLAZE_POWDER
 
 I would go to the link above and find the blaze rod ID, I'd find it's minecraft:blaze_rod. We'd take out the minecraft: to be left with blaze_rod. We simply then add this to the config:
 
-    blazeI:
-    BLAZE_POWDER
-    BLAZE_ROD
+    blaze:
+        ingredients:
+        - BLAZE_POWDER
+        - BLAZE_ROD
 
-Now when we restart or reload the server (remember - NOT /hp reload), we can now craft a blaze head using a skull, blaze powder and a blaze rod! However please remember that the skull cannot be removed, this is not a custom recipe plugin (just for skulls).
+Now when we restart or reload the server (remember - NOT /hp reload), we can now craft a blaze head using a skull, blaze powder, and a blaze rod! However please remember that the skull cannot be removed, this is not a custom recipe plugin (just for skulls).
