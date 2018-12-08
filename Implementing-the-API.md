@@ -94,3 +94,18 @@ Description: Gets a challenge by its actual name in the challenges.yml config.
 String name - The configuration name of the challenge, e.g "first_heads_sold".
 
 Returns the requested challenge.
+
+# Events
+
+## EntityDropHeadEvent
+Description: Fires when an entity's head is dropped.
+
+### boolean isCancelled()
+Description: Returns whether the event is cancelled or not.
+
+Returns true if the event is cancelled.
+
+### void setCancelled(boolean b)
+Description: Sets whether the event is cancelled or not.
+
+boolean b - If set to true, the event is cancelled.
