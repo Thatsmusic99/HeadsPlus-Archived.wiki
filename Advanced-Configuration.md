@@ -152,3 +152,9 @@ Take the "parrot" value under the "heads" section. Then, go to heads.yml and add
          - HP#parrot
 
 The HP# prefix says it comes from headsx.yml. Now just reload the config and watch the magic happen!
+
+# Configuring challenges.yml
+
+# Configuring levels.yml
+
+# Configuring inventories.yml
