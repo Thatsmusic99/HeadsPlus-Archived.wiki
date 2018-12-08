@@ -15,7 +15,8 @@ In short, HeadsPlus is a heads plugin made to replace all outdated head plugins 
 - Despite having a native version of 1.13, it supports backwards compatibility of up to 1.8.x - probably the scariest thing I've achieved so far in development.
 - Much more!
 
-* Does not apply if your server is in offline mode, and I can't guarantee this will happen every time.
+\* Does not apply if your server is in offline mode, and I can't guarantee this will happen every time.
+
 ** This is to avoid heavy exploits that could be abused. Read below on how to set crafting up properly.
 
 ## What HeadsPlus needs you to do when installing to a server
