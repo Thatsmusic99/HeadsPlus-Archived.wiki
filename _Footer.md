@@ -1,1 +1,1 @@
-The HeadsPlus plugin built by Thatsmusic99 is open-source for educational purposes only, not for copying or collaborating. If you choose to create a copy of HeadsPlus using the provided code, fork it and only use it privately with a notice that the plugin has been modified. If you want to collaborate code, create a pull request and I will look at it. Thank you.
+HeadsPlus by Thatsmusic99, 2017-2018
