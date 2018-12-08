@@ -28,27 +28,27 @@ In the world called "pvp", heads cannot be dropped or crafted.
 
 ## Section 2: whitelist
 
-<WIP>
+WIP
 
 ## Section 3: mysql
 
-<WIP>
+WIP
 
 ## Section 4: theme-colours
 
-<WIP>
+WIP
 
 ## Section 5:
 
-<WIP>
+WIP
 
 ## Section 6: Perks
 
-<WIP>
+WIP
 
 ## Section 7: Mechanics
 
-<WIP>
+WIP
 
 # Configuring heads.yml
 The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
