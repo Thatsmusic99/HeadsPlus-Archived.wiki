@@ -1,123 +1,54 @@
-# Editing config.yml (CURRENTLY OUT OF DATE)
+# config.yml
+**The wiki is going under a rewrite. Any questions please ask on Spigot, or on the public Discord.**
 
-Because the plugin has so many features that can be changed to your liking, the config can look scary and make absolutely no sense whatsoever. For example, what's the difference between N and DN? Here's a small guide to the config files:
+Because the plugin has so many features that can be changed to your liking, the config has so many options that *may* break the plugin in one click BUUUUUUUUT let's make sure that doesn't happen!
 
-## The blacklist
-One pleasant thing about this plugin is that it allows you to blacklist commonly used heads found on sites such as freshcoal, or even racist/inappropriate heads raiders/griefers could spam. The blacklist can be easily modified IG, using the following command:
+## Section 1: blacklist
+This is what handles the blocking of heads or events.
 
-    /headsplus blacklistadd <IGN>
-
-This command will NOT log capital letters due to the way the plugin processes the blacklist, so don't worry about inserting any caps. However, if you do this:
+Section "default" is what stops specific heads being given. For example:
 
     blacklist:
-        Thatsmusic99
+        default:
+            enabled: true
+            list: 
+            - Thatmusic99
 
-This is nothing to worry about. The plugin still takes in the IGN and blacklists it, whether it has a capital letter or not. 
+Whilst "enabled" (meaning the blacklist is on) is true, the head of player "Thatsmusic99" can't be retrieved from /head.
 
-To remove heads, you can manually remove them from the config or use this command:
+Section "world" stops heads from dropping and being dropped in that specified world.
 
-    /headsplus blacklistdel <IGN>
+    blacklist:
+        world:
+            enabled: true
+            list: 
+            - pvp
 
-Any letters that cannot be read in the config will not be processed (this is automatic, so it wasn't my magic or anything), so it doesn't break the plugin.
+In the world called "pvp", heads cannot be dropped or crafted.
 
-## Turning the blacklist on and off
-Time to take some pressure off everyone. The config and IG command for enabling/disabling is simple, for the config just do:
+## Section 2: whitelist
 
-    blacklistOn: false
+<WIP>
 
-to disable, and the IG command:
+## Section 3: mysql
 
-    /hp blacklist [On|Off]
+<WIP>
 
-The [On|Off] parameters are optional. Without them, if the blacklist is enabled, it is disabled, if disabled, it is re-enabled.
+## Section 4: theme-colours
 
-## The World blacklist
-Are there worlds where you don't want mobs and the such to drop heads? Where you don't want players to craft heads and make easy money? Easy fix. In the config, you'll find blacklistw (blacklist world):
+<WIP>
 
-    blacklistw: []
+## Section 5:
 
-To add onto it in game, you can use the command:
- 
-    /hp blacklistwadd <World>
+<WIP>
 
-And to just remove, do:
+## Section 6: Perks
 
-    /hp blacklistwdel <World>
+<WIP>
 
-## The whitelist
-Why blacklist every single head in the world when you can just use this simplistic tool? That's right. We have whitelists now!
+## Section 7: Mechanics
 
-This works in the same manner as blacklists, but will override them. So if you have a blacklisted head that isn't whitelisted, then you'll get told that the head isn't whitelisted. But if that head was whitelisted, it would still be blacklisted.
-
-## SellHeads
-The sellHeads option requires only Vault in order to run properly. If these are not enabled on your server, then HeadsPlus won't be able to use the SellHeads command.
-
-But if you don't want players making easy cash from heads, you can easily disable it:
-
-    sellHeads: false
-
-## CraftHeads
-Unlike other plugins, HeadsPlus offers custom recipes. But if you want to disable these recipes, you can disable them here:
-
-    craftHeads: false
-
-## Auto reload on first join
-What the config's talking about here is that after the server starts up, the first player that joins will trigger the reload command. This is an option because some servers may have issues with head textures and sometimes lore not showing up when someone tries to craft a skull. If you don't have craftHeads on or your server loads head textures just fine, you can disable it, however I would recommend keeping it on for best experience:
-    
-    autoReloadOnFirstJoin: true
-
-## World blacklist
-Unlike the blacklist of heads, this blacklists worlds where you don't want mobs to drop their heads and players to craft heads. Take for example creative worlds - you don't want everyone crafting heads and making easy money from Creative, which is why craftHeads is disabled by default. To add a world, you just have to add the world name to the blacklistw option:
-
-    blacklistw:
-    - creative
-
-Or use the command to add a world:
-
-    /hp blacklistwadd <World>
-
-Or to remove:
-
-    /hp blacklistwdel <World>
-
-## Toggling the world blacklist
-Sometimes we just need a change, don't we? To disable the world blacklist, tweak the option:
-
-    blacklistwOn: true
-
-to false. Or you can use the command:
-
-    /hp blacklistw [On|Off]
-
-## Theme colors
-### Added in 1.1.0
-A recent new feature came out, introducing the theme colors. This can be modified in the config - but what does it do? It allows you to change the colors on the help menu. It's pretty self-explanatory - all Minecraft colors are accepted, however you can't used the color codes, e.g &5, &7 etc. You'll have to use the official names.
-
-### Other themes
-Or alternatively, there's the custom themes. How to get those themes though? It's easier said than done; find the value theme (DON'T CHANGE pTheme!!), and include one of the following values:
-
-- Classic
-- Coal
-- Iron
-- Ruby
-- Diamond
-- Emerald
-- Amethyst
-- Ocean
-- Beehive
-- Sapphire
-
-## Update checker and notifier
-This is pretty self-explanatory. The update checker checks for plugin updates, so if you turn it off, it won't check for updates. If it is turned on, it will search for a new update and post a response in console.
-
-The notifier meanwhile is used to notify admins in game of the update (the permission node is headsplus.notify). This won't change anything in the console.
-
-## Stopping the placement of sellable heads.
-If you place a sellable head and break it again, you'll notice it loses the ability to be sold. Why is this? I don't know either - it's something to do with Spigot or similar. Anyways, let's get to the point.
-
-This option makes it so that sellable heads can't be placed for them to lose their sellable ability. This can always be bypassed:
-
-    stop-placement-of-sellable-heads: false
+<WIP>
 
 # Configuring heads.yml
 The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
