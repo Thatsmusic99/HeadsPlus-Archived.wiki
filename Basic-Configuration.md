@@ -28,9 +28,29 @@ In the world called "pvp", heads cannot be dropped or crafted.
 
 ## Section 2: whitelist
 
-WIP
+This is the part of the plugin that restricts players to certain heads only they can use. You simply set it up in the same way you would as the blacklist, e.g:
+
+    whitelist:
+        default:
+            enabled: true
+            list: 
+            - Thatmusic99
+
+Whilst "enabled" is true, the head of player "Thatsmusic99" is the only head that can be retreived from /head.
+
+Similarly for the world section:
+
+    whitelist:
+        world:
+            enabled: true
+            list: 
+            - pvp
+
+The world "pvp" is the only world that can drop heads and allow them to be crafted.
 
 ## Section 3: mysql
+
+If you're familiar with MySQL, you're capable of storing data that HeadsPlus uses in your server's database(s).
 
 WIP
 
