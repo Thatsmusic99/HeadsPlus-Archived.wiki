@@ -10,5 +10,6 @@
   * [heads.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#configuring-headsyml)
   * [messages.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#editing-messagesyml)
   * [crafting.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#editing-craftingyml)
+- [Honourable Mentions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Honourable-mentions)
 
 this is wip
