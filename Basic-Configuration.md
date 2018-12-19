@@ -50,23 +50,40 @@ The world "pvp" is the only world that can drop heads and allow them to be craft
 
 ## Section 3: mysql
 
-If you're familiar with MySQL, you're capable of storing data that HeadsPlus uses in your server's database(s).
+If you're familiar with MySQL, you're capable of storing data that HeadsPlus uses in your server's database(s). This will be able to store the data the plugin stores in a database other than the files that data is saved to by default.
 
-WIP
+It's pretty straightfoward overall:
+
+Option "host": The name of the database's host, e.g "localhost".
+Option "port": The port for the database, e.g 3306.
+Option "database": The name of the database that the data is being saved to.
+Option "username": The name of the user that will allow the plugin to access the server database.
+Option "password": The password that grants access to the user mentioned above.
+Option "enabled": Decides whether the plugin should use MySQL or not.
 
 ## Section 4: theme-colours
 
+Theme colours change the colours that come up in the help menu or head info menu and such. You shouldn't change the "plugin-theme-dont-change" option, otherwise your theme won't change!
+
+You can either customise the themes yourself, or choose from the pre-made themes made:
+
+- Classic
+- Coal
+- Iron 
+- Ruby
+- Diamond
+- Emerald
+- Amethyst
+- Ocean
+- Beehive
+- Nether
+- Sapphire
+
+## Section 5: Perks
+
 WIP
 
-## Section 5:
-
-WIP
-
-## Section 6: Perks
-
-WIP
-
-## Section 7: Mechanics
+## Section 6: Mechanics
 
 WIP
 
