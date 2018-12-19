@@ -11,7 +11,7 @@
 - [X_Artimis_X](https://www.spigotmc.org/members/glaceonqueen.391579/)
 
 ## Simply supportive and deserves hugs
-- (Note: this regards towards the plugin, directly or indirectly)
+(Note: this regards towards the plugin, directly or indirectly)
 
 - [josh13_](https://www.spigotmc.org/members/josh13_.511188/)
 - [Niestrat99](https://www.spigotmc.org/members/niestrat99.190540/)
