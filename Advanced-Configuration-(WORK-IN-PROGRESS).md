@@ -59,6 +59,14 @@ For example, if we have the decoration section in sections and want to set bush_
 
 See? Easy!
 
+You can always add your own custom sections if there aren't enough. Make them in this format:
+
+    alphabet:
+        display-name: '&8[&6Alphabet&8]'
+        texture: HP#wood_a
+
+"alphabet" is the section ID and is used in the "section" option for heads.
+
 ### Database value
 
 So if you want the head to show up in the selector, you can just set this option to true. Or if you just want it for configuration purposes, just set it to false. In this case we do want it in the selector, why else would we give it a section?
