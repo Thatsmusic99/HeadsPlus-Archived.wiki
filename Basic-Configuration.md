@@ -109,7 +109,35 @@ Decides whether the plugin will load head recipes or not. If this is set to true
 
 ### heads-selector
 
+This will either enable or disable the use of /heads, but not ignore headsx.yml if you use custom heads in heads.yml or similar.
 
+### challenges
+
+Enables and disables /hpc (challenges). 
+
+### leaderboards
+
+Enables and disables /hplb (leaderboards). This will not stop the plugin from counting up plugin activity, however, such as head drops, crafting and selling.
+
+### levels
+
+Enables and disables the plugin leveling system. Levels are based on how much XP you receive for using the plugin's features.
+
+### player-death-messages
+
+Enables and disables death messages being posted when a player drops their head after death.
+
+### death-messages
+
+The actual messages used for death messages when a player loses their head. Use {player} as a placeholder for the dead player, and {killer} for the player who killed them.
+
+### smite-player-if-they-get-a-head
+
+This was an April Fool's joke but the name says it all. I'm being serious. It does work. Trust me. For some reason I never got rid of it.
+
+### mask-powerups
+
+Allows mask effects to be applied when you place a specific mob's head on your head. Effects can be modified in heads.yml.
 
 ## Section 6: Mechanics
 
