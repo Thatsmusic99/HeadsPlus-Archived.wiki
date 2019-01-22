@@ -79,9 +79,37 @@ You can either customise the themes yourself, or choose from the pre-made themes
 - Nether
 - Sapphire
 
+Please note there is a possibility these will be removed after version 6.0.0.
+
 ## Section 5: Perks
 
-WIP
+Just before I get onto the boring mechanics - let's have some fun with the perks!
+
+### sell-heads
+
+Allows heads to be sold. If disabled, /sellhead will be disabled too.
+
+### drop-heads
+
+Allows heads to be dropped from all mobs that have the option enabled. Chances/head options are configured in heads.yml.
+
+### ignore-players
+
+If players are added to this list, that means their head won't be dropped regardless of chance.
+
+### craft-heads
+
+Allows heads to be crafted, and to avoid heavy exploiting, it is disabled by default. Just to give you an idea of what these exploits are, here they include crafting the heads in creative mode and then selling them.
+
+Remember this DOESN'T DISABLE CRAFTING! The recipes will still be loaded.
+
+### disable-crafting
+
+Decides whether the plugin will load head recipes or not. If this is set to true, recipes won't load until the server restarts and the option is set to false by default.
+
+### heads-selector
+
+
 
 ## Section 6: Mechanics
 
