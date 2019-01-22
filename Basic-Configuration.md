@@ -252,6 +252,28 @@ I've put these two placeholders under the same title because they can be used in
     sell-success
     buy-success
 
+## Changing the language of the plugin
+
+HeadsPlus supports several languages currently, and to change the messages to the desired language yourself isn't too hard.
+
+There is an option called "locale" and that's all you change in the config - job done. DON'T touch pLocale though, since that's what the plugin uses when it picks up a new language to translate each message to.
+
+The following languages available currently include:
+
+- Romanian (Română) by DariusTK (code: ro_ro)
+- Hungarian (Magyar) by Toldi (hu_hu)
+- Spanish (Español) by AlansS53 (es_es)
+- German (Deutsch) by Niestrat99 (in upcoming release 5.3.6)
+- LOLCat (lolcat)
+- English, UK (en_uk)
+
+The codes in the brackets are what you put into locale, so for example:
+
+    locale: es_es
+    pLocale: en_uk
+
+Will change the plugin's language to Spanish after reload.
+
 # Editing crafting.yml
 Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply that it can't be reloaded when you issue /hp reload (true fact, and I apologize - this is why when I mention the startup, you have to reload or restart the server. However, I recently discovered you can do /hp reload after you've set up the config, NOT modified).
 
