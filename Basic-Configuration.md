@@ -154,7 +154,7 @@ When changing this value, it will change the head dropped when spawned in, e.g: 
     zombie:
         name: MHF_Zombie
 
-So the head spawned when a zombie dies is a zombie head. Unlike DN, you MUST NOT INCLUDE QUOTES. Since the death event takes strings straight from the config, it won't accept quotes. Who's ever seen quotes in IGNs anyway?
+So the head spawned when a zombie dies is a zombie head. 
 
 Now let's tweak the plugin and mess around a bit. Let's say we want the option to drop a chicken head. Go into the config and type:
     
@@ -169,7 +169,7 @@ This option means the chances of a head being dropped. 100 means every time, 0 m
     zombie:
         chance: 25
 
-So what if we want zombie heads to have a 1 in 2 chance of dropping? 1 in 2 also means 50 in 100, so we change zombieHeadC to 50:
+So what if we want zombie heads to have a 1 in 2 chance of dropping? 1 in 2 also means 50 in 100, so we change chance to 50:
 
     zombie:
         chance: 50
@@ -179,24 +179,22 @@ So now zombie heads are now fairly common.
 ## Display Name
 This option is simply the displayed name of a head when you hover over the head or hold it. It is the only option that can accept colour and format codes. 
 
-Seeing that it's pretty self-explanatory, there's a small twist when it comes to changing the display name of player heads: it uses a placeholder, %player%.
+Seeing that it's pretty self-explanatory, there's a small twist when it comes to changing the display name of player heads: it uses a placeholder, {player}.
 
 For example, say I killed Basher372 and this was the player display name value:
 
     player:
-        display-name: '%player%''s head'
+        display-name: '{player}''s head'
 
 Remember when including apostrophes, you have to use two of them - one would simply mess up the config and throw errors, which you don't want. Not to mention the config likes to have apostrophes at the beginning and end of the HeadDN value, so if you forget those, the config one again won't be happy.
 
-The display name of the skull will end up being Basher372's head - %player% is replaced with Basher372.
+The display name of the skull will end up being Basher372's head - {player} is replaced with Basher372.
 
 ## Price
 If you're selling heads and want to give them a specific price, you can easily toggle this. Say for example I wanted to sell a sellable llama head for $50.00, but then again, the config is scary and all I see is this:
 
     llama:
         price: 0.0
-
-The reason the 0.0 is there is because the value is a double, not an int, so in other words you have to put a decimal place unless you want the plugin to start yelling at you.
 
 However, we can easily set it to:
 
@@ -218,11 +216,13 @@ Then simply change it to:
 
 And et voila, you've got a heavenly human on fire!
 
+22/01/19 - I'm looking back at this entry and wondering what the hell I was on when typing this.
+
 # Editing messages.yml 
 Simply, all messages support color and format codes. However, there are some placeholders to take note of:
 
 ## The {name} placeholder
-Name of either a head, or name being added to the blacklist. Can be added in:
+Name of either a head or name being added to the blacklist. Can be added in:
 
     world-added
     world-removed
@@ -253,7 +253,7 @@ I've put these two placeholders under the same title because they can be used in
     buy-success
 
 # Editing crafting.yml
-Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply because it can't be reloaded when you issue /hp reload (true fact, and I apologise - this is why when I mention the startup, you have to reload or restart the server. However I recently discovered you can do /hp reload after you've set up the config, NOT modified).
+Time for the scariest of them all, and personally my least favourite - crafting.yml. The reason being simply that it can't be reloaded when you issue /hp reload (true fact, and I apologize - this is why when I mention the startup, you have to reload or restart the server. However, I recently discovered you can do /hp reload after you've set up the config, NOT modified).
 
 ## Adding ingredients
 
