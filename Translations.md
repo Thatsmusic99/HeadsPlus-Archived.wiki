@@ -6,7 +6,7 @@ If you're interested in helping translate HeadsPlus, let TM know in a private me
 
 **French:** - _Open_  
 
-**German:** - _Open_ 
+**German:** - 100% complete by Niestrat99
  
 **Spanish:** - 100% complete by AlansS53
 
