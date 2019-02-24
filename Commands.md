@@ -164,6 +164,11 @@ Description: Displays your own or another player's profile.
 Permission: headsplus.maincommand.profile
 Permission to view other profiles: headsplus.maincommand.profile.others
 
+### Conjure command
+Usage: /headsplus conjure <Entity> [Amount] [Index] [Colour]
+Description: Retreives a head of a specific type.
+Permission: headsplus.maincommand.conjure
+
 ### Head information command
 Permission: headsplus.maincommand.headinfo
 
