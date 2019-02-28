@@ -141,7 +141,69 @@ Allows mask effects to be applied when you place a specific mob's head on your h
 
 ## Section 6: Mechanics
 
-WIP
+### theme
+
+Sets the theme for the plugin, aka changing the colours of things such as the help menu.
+
+Available themes include:
+
+- CLASSIC
+- COAL
+- IRON
+- RUBY
+- DIAMOND
+- EMERALD
+- AMETHYST
+- OCEAN
+- BEEHIVE
+- NETHER
+- SAPPHIRE
+
+### update
+
+Manages the update checker. "Check" will check for an update in general and send a notification in console when an update is available. "Notify" will actually notify players in game who have the permission "headsplus.notify".
+
+### allow-looting-enchantment
+
+Decides whether to allow the looting enchantment to affect how many heads an entity drops on death.
+
+### looting: ignored-entities
+
+If the looting enchantment is enabled, you can choose some entities to ignore, e.g player heads.
+
+### stop-placement-of-sellable-heads
+
+Stops players from placing sellable/HeadsPlus heads. If you place a head and break it again, it is no longer sellable.
+
+### sellhead-gui
+
+Decides whether to use the sellhead GUI when typing /sellhead or to just sell the heads in your hand.
+
+### debug: create-debug-files
+
+When an error is thrown, it decides whether to create a debug file that can be sent to the author of the plugin. You can submit debug reports in the plugin discussion or Discord (NOT REVIEWS)
+
+### debug: print-stacktraces-in-console
+
+If true, all stacktraces caused by errors will be printed in the console.
+
+### debug: console - debugging
+
+Decides whether to enable debugger mode in the console, which will display information about the plugin's general activity as the server is running.
+
+### debug: console - level
+
+The level at which the debugging is enabled - level 1 being the least detailed, level 3 being the most.
+
+### anvil-menu-search
+
+Decides whether to enable the anvil GUI when searching for heads in the heads selector. This can cause issues, so it is disabled by default and replaced with the currently more reliable option: using the chat box.
+
+### mythicmobs
+
+Decides whether to not drop heads if an entity comes from MythicMobs - meaning that if it is a MM mob, it won't drop heads.
+
+WIP still
 
 # Configuring heads.yml
 The heads.yml file is what keeps track of all the heads, what they drop, what the chances are of them dropping and what they're called. Here's how to configure it.
