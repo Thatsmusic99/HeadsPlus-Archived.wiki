@@ -1,6 +1,4 @@
-# Configuring headsx.yml
-
-As of 3.0.0-BETA, headsx.yml is now a config. But what is it? In some cases it looks like heads.yml but with an x on it. I'll explain the main features of it, and why it's a thing.
+As of 3.0.0-BETA, headsx.yml is now a config. But what is it? I'll explain the main features of it, and why it's a thing.
 
 ## Why do we have headsx.yml?
 
@@ -160,9 +158,3 @@ Take the "parrot" value under the "heads" section. Then, go to heads.yml and add
          - HP#parrot
 
 The HP# prefix says it comes from headsx.yml. Now just reload the config and watch the magic happen!
-
-# Configuring challenges.yml
-
-# Configuring levels.yml
-
-# Configuring inventories.yml
