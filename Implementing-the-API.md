@@ -70,7 +70,7 @@ Returns the type of mob that the head comes from, or "invalid" if none of them.
 ### int getPlayerInLeaderboards(OfflinePlayer p, String section, String database)
 Description: Gets the score a player has in the leaderboards.
 
-OfflinePlayer p - The player being quieried.
+OfflinePlayer p - The player being queried.
 String section - Either "total" to get all mobs or a specific mob name.
 String database - Either "headspluslb" for hunting, "headsplussh" for selling, or "headspluscraft" for crafting.
 
