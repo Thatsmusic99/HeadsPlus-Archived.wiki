@@ -50,7 +50,7 @@ When the challenge is displayed in the challenges menu, it'll have a display nam
     EASY_MEDIUM:
         my_challenge:
             name: My Challenge
-            header: "&8[&c&lMy Challenge!&8]
+            header: '&8[&c&lMy Challenge!&8]'
         broken_bones:
         ...
 
@@ -63,7 +63,7 @@ The description of the challenge speaks for itself. This will be displayed in th
     EASY_MEDIUM:
         my_challenge:
             name: My Challenge
-            header: "&8[&c&lMy Challenge!&8]
+            header: '&8[&c&lMy Challenge!&8]'
             description: 
             - "&7Sell 20 heads!"
         broken_bones:
@@ -85,9 +85,198 @@ So in our little custom challenge, we want to sell the heads. In this case, we w
     EASY_MEDIUM:
         my_challenge:
             name: My Challenge
-            header: "&8[&c&lMy Challenge!&8]
+            header: '&8[&c&lMy Challenge!&8]'
             description: 
             - "&7Sell 20 heads!"
             type: SELLHEAD
         broken_bones:
         ...
+
+### Setting a head minimum
+
+So next we need a minimum amount of heads to complete the challenge - these heads won't be removed nor do they need to be in your inventory, as the plugin already tracks the amount of heads acquired by a player at a time.
+
+For example, in this challenge, we want 20 heads to be sold, so 20 heads is the minimum amount of heads we want. So, this is the option we add:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+        broken_bones:
+        ...
+
+### Setting the reward type (and amount)
+
+After that, we want to reward the player for completing the challenge. But how do we do that? Well, it is pretty simple...
+
+Firstly we want a reward type. There are five different reward types to choose from:
+
+- ECO (gives money)
+- ADD_GROUP (adds a group if you're using a permissions plugin like PEX)
+- REMOVE_GROUP (removes a group - I mean... it is a way to reward people, right??)
+- GIVE_ITEM (gives an item or items)
+- RUN_COMMAND (runs a command via console or via player)
+
+For each example, we also want a value. Here are the values we could use for each reward type:
+
+### ECO
+
+So let's say we want to give players money - this is just a simple example. The reward-value as a result will be let's say $300. No problem - so the challenge will look like this as a result:
+
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: ECO
+            reward-value: 300
+        broken_bones:
+        ...
+
+### ADD_GROUP and REMOVE_GROUP
+
+Adding - let alone removing - a group to a player is just as simple as handing out cash. For the reward-value, you just need the group name - that's it. Literally. So as a result, it will look like this:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: ADD_GROUP
+            reward-value: VIP
+        broken_bones:
+        ...
+
+If you are removing a group though, change ADD_GROUP to REMOVE_GROUP.
+
+### GIVE_ITEM
+
+Unlike ECO and ADD/REMOVE_GROUP, GIVE_ITEM is a little more tricksy. But to make it simple, let's give out 5 diamonds to the player who completes this challenge in question. The reward-value itself will be DIAMOND. However, we have an extra option to add called item-amount, which will decide the amount of the said item we're giving - in this case, 5. So, the challenge will look like this:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: GIVE_ITEM
+            reward-value: DIAMOND
+            item-amount: 5
+        broken_bones:
+        ...
+
+Now does it look any less tedious?
+
+### RUN_COMMAND
+
+I'd say to an extent that RUN_COMMAND is in between being easy and being a little hard to handle - but no worries, that can be explained fine.
+
+Firstly, we want the command you're going to run itself. If you want to use the player's name at any point, just type {player}. Let's say for example /god Thatsmusic99 when I finish the challenge - the command is going to be "god {player}". Remember, do not add the slash!
+
+Now do we want to run the command from the player or the console? We add a new option called "command-sender", and have two options to set it to: "player" or "console". If this option isn't added, it will automatically make the player send the command. But in this case, we want the console to run it - so we use "console".
+
+So in the end, our challenge looks like this:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: RUN_COMMAND
+            reward-value: 'god {player}'
+            command-sender: console
+        broken_bones:
+        ...
+
+There we go - it was tough, but we did it!
+
+### Setting the head type
+
+Now we want to sell a specific type of heads - how can we manage that? No problem: there are several head types to choose from, including every mob in your MC version. Examples can include "creeper", "ocelot", "zombie" and so on.
+
+But to sell every head? There's an option for that - "total", which we want to use in our case!
+
+So let's add it in - the option name for this being head-type:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: ECO
+            reward-value: 300
+            head-type: total
+        broken_bones:
+        ...
+
+We're almost there! Just two more options to go - one of them required, the other optional to make your life easier.
+
+### XP
+
+HeadsPlus has a leveling system which you can tailor to your taste as much as you like now - and to earn those levels, you gain XP, which can be earned from challenges as an example. But how much XP you want to give for an individual challenge can be controlled easily!
+
+Let's say we want to add 100 XP (remember this can't be stored as decimals/doubles). We simply add a new option called xp:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: ECO
+            reward-value: 300
+            head-type: total
+            xp: 100
+        broken_bones:
+        ...
+
+And then it's done! Unless of course you want to check the last feature out.
+
+### Reward String
+
+When you hover your cursor over the challenge, you'll see a description and a reward - the reward description can be managed by the plugin itself... but why can't we?
+
+Don't worry, we sure can change it - just by overriding it with an option called reward-string.
+
+For example, if I want the reward to display as "A lot of money and a free hug!", it can simply be added with:
+
+    EASY_MEDIUM:
+        my_challenge:
+            name: My Challenge
+            header: '&8[&c&lMy Challenge!&8]'
+            description: 
+            - "&7Sell 20 heads!"
+            type: SELLHEAD
+            min: 20
+            reward-type: ECO
+            reward-value: 300
+            head-type: total
+            xp: 100
+            reward-string: 'A lot of money and a free hug!'
+        broken_bones:
+        ...
+
+How sweet, a free hug... and that's it! It's over. Thank God. 
+
+Any questions regarding challenges, feel free to ask me on Spigot or Discord.
