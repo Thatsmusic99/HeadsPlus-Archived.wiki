@@ -12,6 +12,7 @@
   * [crafting.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#editing-craftingyml)
 - [Advanced Configuration](https://github.com/Thatsmusic99/HeadsPlus/wiki/Advanced-Configuration)
   * [headsx.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-headsx.yml)
+  * [challenges.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-challenges.yml)
 - [Honourable Mentions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Honourable-mentions)
 
 this is wip
