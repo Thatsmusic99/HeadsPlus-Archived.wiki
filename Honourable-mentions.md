@@ -9,6 +9,7 @@
 - [Gniewny](https://www.spigotmc.org/members/gniewny.573389/)
 - [steve4744](https://www.spigotmc.org/members/steve4744.71362/) - Also a contributor to the plugin
 - [X_Artimis_X](https://www.spigotmc.org/members/glaceonqueen.391579/)
+- [YouHaveTrouble](https://www.spigotmc.org/members/youhavetrouble.633445/)
 
 ## Simply supportive and deserves hugs
 (Note: this regards towards the plugin, directly or indirectly)
