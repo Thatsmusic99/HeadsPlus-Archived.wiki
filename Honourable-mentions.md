@@ -16,6 +16,6 @@
 (Note: this regards towards the plugin, directly or indirectly)
 
 - [josh13_](https://www.spigotmc.org/members/josh13_.511188/)
-- [Niestrat99](https://www.spigotmc.org/members/niestrat99.190540/) - Also translated the plugin into German
+- [Niestrat99](https://www.spigotmc.org/members/niestrat99.190540/) - Also translated the plugin into German (and loved one <3)
 - Revers29 - Doesn't have a SpigotMC profile
 - [foncused](https://www.spigotmc.org/members/foncused.17675/)
