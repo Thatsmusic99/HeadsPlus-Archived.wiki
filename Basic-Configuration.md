@@ -325,9 +325,10 @@ The following languages available currently include:
 - Romanian (Română) by DariusTK (code: ro_ro)
 - Hungarian (Magyar) by Toldi (hu_hu)
 - Spanish (Español) by AlansS53 (es_es)
-- German (Deutsch) by Niestrat99 (in upcoming release 5.3.6)
+- German (Deutsch) by Niestrat99 (de_de)
 - LOLCat (lolcat)
 - English, UK (en_uk)
+- French (Français) by Alexisparis007 (fr_fr)
 
 The codes in the brackets are what you put into locale, so for example:
 
